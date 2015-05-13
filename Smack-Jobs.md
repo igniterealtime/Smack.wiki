@@ -1,4 +1,4 @@
-This is a list of open *unpaid* Jobs for Smack, i.e. work that could/should be done.
+This is a list of open **unpaid** Jobs for Smack, i.e. work that could/should be done.
 If you are interested in helping open source development by taking one of these Jobs then please contact us in #smack (Freenode, IRC) before you start coding. It's important that we discuss the road-map and design of your project.
 Jobs tagged with "GSOC" are potential Google Summer of Code Projects (of course, only if we are accepted).
 
