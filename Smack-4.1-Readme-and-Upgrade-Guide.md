@@ -35,8 +35,8 @@ API Changes
 - SmackConfiguration.DEBUG_ENABLED became SmackConfiguration.DEBUG
 
  
-Including Smack 4.1
-===================
+Including Smack 4.1 into your project
+=====================================
 
 Compared to Smack 4.0, Smack 4.1 provides two artifacts as entry points that you can refer to when including Smack in your project. **A typical Smack setup may also want to additional declare dependencies on smack-tcp, smack-extensions and smack-experimental**
 
