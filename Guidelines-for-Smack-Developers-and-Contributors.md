@@ -30,7 +30,7 @@ Differences will be indicated.
 Indentation
 ------------
 
-Smack uses 4 spaces for indentation. And while some Smack developers prefer tabs over spaces, it's more important to use the same style.
+Smack uses 4 spaces for indentation.
 
 ```java
 /**
@@ -266,10 +266,10 @@ Potentially long-running and blocking methods should always state in the documen
 Exception handling
 ------------------
 
-If your code raises exceptions related to an XMPP error (e.g. errornous responses, packet reply timout, IO exception) you may want to rethrow this exception as an XMPPException. To do this use the constructor of XMPPException that allows you to wrap the causing exception and add a message to it. Do not add the cause by concatenating the exceptions message to the message string.
+If your code raises exceptions related to an XMPP error (e.g. erroneous responses, stanza reply timeout, IO exception) you may want to rethrow this exception as an SmackException. To do this use the constructor of SmackException that allows you to wrap the causing exception and add a message to it. Do not add the cause by concatenating the exceptions message to the message string.
 
 ```java
-throw new XMPPException("something went wrong: " + e.getMessage());
+throw new SmackException("something went wrong: " + e.getMessage());
 ```
  
 Instead wrap the Exception:
@@ -279,7 +279,7 @@ try {
     ...
 }
 catch (TimeoutException e) {
-    throw new XMPPException("something went wrong", e);
+    throw new SmackException("something went wrong", e);
 }
 ```
  
@@ -490,7 +490,8 @@ Developing with Eclipse
 Gradle is able to create the Smack projects for you with
  
 `gradle eclipse`
- 
-Make sure to also activate the provided Eclipse code formatter found under `resources/eclipse/smack_formatter.xml`
+
+Now you can import the Smack projects into Eclipse. Make sure to have "Search for nested subprojects" checked when importing!
+After importing activate the provided Eclipse code formatter found under `resources/eclipse/smack_formatter.xml`
  
 Happy coding!
