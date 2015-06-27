@@ -15,7 +15,9 @@ clean the directory (`git clean -x -d -f`)
 
 Release with
 
-`gradle eclipse uploadArchives distributionZip`
+`gradle eclipse uploadArchives distributionZip install`
+
+Note that only `uploadArchives` is required for the actual upload. But `eclipse`, `distributionZip` and `install` are usually a good idea to perform together with the upload.
 
 Then 
 
