@@ -22,7 +22,21 @@ join() works by sending a Presence to the MUC JID. If the MUC does not exist/is 
 
 We could query the MUC JID using disco#info before joining, so that we can determine if it is a MUC and if the server does respond. After that, we could significantly increase the timeout or make the join handler completely asynchronous.
 
-Decided changes
-===============
+Potential Changes
+=================
 
-(nothing yet)
+MUC Enter Configuration
+-----------------------
+
+`MucEnterConfiguration`
+
+`MucEnterConfiguration.Builder builder`
+
+`builder.setNickname(Resourcepart)`
+`builder.setTimeout(long)`
+`builder.setPassword(String)`
+`builder.setDiscussionHistory(DiscussionHistory)`
+`builder.noHistory()`
+`builder.setPresence(Presence)`
+
+
