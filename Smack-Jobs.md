@@ -24,7 +24,7 @@ See [WebSocket (RFC 7395)](https://www.rfc-editor.org/rfc/rfc7395.txt).
 Add support for vCard4 (XEP-292) and add abstraction layer for vcard-temp
 -------------------------------------------------------------------------
 **Difficulty**: medium-hard
-**Tags**: Java, Vcard
+**Tags**: Java, Vcard, GSOC
 
 See https://igniterealtime.org/issues/browse/SMACK-685 and http://xmpp.org/extensions/xep-0292.html
 
