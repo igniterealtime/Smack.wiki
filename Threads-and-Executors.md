@@ -27,6 +27,8 @@ Thoughts
 
 MultipleQueueNonConcurrentExecutionThreadSharingExecutor
 
+DRAFT/WIP: May summons dragons when implemented and executed.
+
 ```
 AtomicInteger queuesState;
 
