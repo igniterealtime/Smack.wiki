@@ -28,8 +28,11 @@ Thoughts
 MultipleQueueNonConcurrentExecutionThreadSharingExecutor
 
 ```
+AtomicInteger queuesState;
+
 put(Runnable runnable, int queueID) {
-  queues[queueID].put(runnable)
+  queues[queueID].put(runnable);
+  queuesState++;
   if (!inExecution[queueId] && currentWorkers < maxWorkers) {
     // create new worker
   }
@@ -37,20 +40,25 @@ put(Runnable runnable, int queueID) {
 
 workerLoop() {
   Runnable work = null;
+  int savedQueueState = queuesState;
   for (int i = 0; i < maxQueues; i++)
-    if (queues[i].isEmpty()) continue;
-    if (inExecution[i]) continue;
-    work = queues[i].pop();
-    inExecution[i] = true;
+    synchronized (queues[i]) {
+      if (queues[i].isEmpty()) continue;
+      if (inExecution[i]) continue;
+      work = queues[i].pop();
+      inExecution[i] = true;
+    }
     work();
     inExecution[i] = false;
   }
-  if (noNewWorkAddedSinceBeginningOfLoop)
-    if (currentWorkers > minWorkers) {
-     currentWorkers--;
-     return;
-    } else {
-       // sleep until new work
+  synchronized (this) {
+    if (savedQueuedState == queuesState)
+      if (currentWorkers > minWorkers) {
+       currentWorkers--;
+       return;
+      } else {
+         // sleep until new work
+      }
     }
   }
 }
