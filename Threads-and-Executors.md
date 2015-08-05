@@ -52,7 +52,7 @@ workerLoop() {
     inExecution[i] = false;
   }
   synchronized (this) {
-    if (savedQueuedState == queuesState)
+    if (savedQueuedState == queuesState) // if no new work
       if (currentWorkers > minWorkers) {
        currentWorkers--;
        return;
