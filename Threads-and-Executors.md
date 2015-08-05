@@ -27,6 +27,7 @@ Thoughts
 
 MultipleQueueNonConcurrentExecutionThreadSharingExecutor
 
+```
 put(Runnable runnable, int queueID) {
   queues[queueID].put(runnable)
   if (!inExecution[queueId] && currentWorkers < maxWorkers) {
@@ -53,3 +54,4 @@ workerLoop() {
     }
   }
 }
+```
