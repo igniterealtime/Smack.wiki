@@ -2,17 +2,17 @@ Current Threads/Executors
 =========================
 
 **AbstractXMPPConnection**
-- executorService (ThreadPoolExecutor, minSize=1(?), maxSize=1) used to invoke collectors and eventually a singleThreadedExecutor for listeners, has a queue size of 100
-- removeCallbacksService (ScheduledExecutorService, minSize=1(?), maxSize=1) used to remove pending callbacks after a timeout
-- cachedExecutorService (CachedThreadPool, minSize=0, maxSize=inf) used for Smack's asyncGo() API, which includes async listeners
-- singleThreadedExecutorService (SingleThreadExecutor, minSize=0, maxSize=1) used to invoke listeners, TODO queue size?
+- `executorService` (ThreadPoolExecutor, minSize=1, maxSize=1) used to invoke collectors and eventually a singleThreadedExecutor for listeners, has a queue size of 100
+- `removeCallbacksService` (SingleThreadedScheduledExecutor, minSize=1, maxSize=1) used to remove pending callbacks after a timeout
+- `cachedExecutorService` (CachedThreadPool, minSize=0, maxSize=inf) used for Smack's asyncGo() API, which includes async listeners
+- `singleThreadedExecutorService` (SingleThreadExecutor, minSize=1, maxSize=1) used to invoke listeners, TODO queue size?
 
 **XMPPTCPConnection**
 - reader thread
 - writer thread
 
 **PingManager**
-- executorService (SingleThreadedScheduledExecutor, minSize=?, maxSize=1) used to schedule server pings
+- executorService (SingleThreadedScheduledExecutor, minSize=1, maxSize=1) used to schedule server pings
 
 
 Thoughts
@@ -23,9 +23,23 @@ Thoughts
 - remove callbacks service could eventually be shared
 - executorService's main (/only?) purpose is being a buffer, i.e. its queue. The other reason it exists is that it's core pool size is one, i.e. there is always one thread ready for work
 
+Possible Savings
+----------------
+
+Current min threads per XMPPTCPConnection + PingManager:
+Min: 6
+
+-1 - Use NIO in XMPPTCPConnection, makes XMPPTCPconnection use one thread for read/write
+-2 - use below data structure to replace `executorService` and `singleThreadedExecutorService`
+-1 - Share remove callbacks service, i.e. make it static (and ensure that it doesn't block VM termination, use daemon threads)
+-1 - Shared pingManager scheduled executor (and ensure that it doesn't block VM termination, use daemon threads, *also* ensure that it doesn't cause memory leaks, eventually use weak refs)
+
+Achievable min threads: 1
+1x thread for XMPPTCPConnection NIO reader/writer
 
 
 MultipleQueueNonConcurrentExecutionThreadSharingExecutor
+--------------------------------------------------------
 
 DRAFT/WIP: May summons dragons when implemented and executed.
 
