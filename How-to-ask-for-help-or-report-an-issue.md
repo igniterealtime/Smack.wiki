@@ -1,3 +1,5 @@
+Before asking for help: Try searching with a internet search engine of your choice for the issue you have. If you get an exception which you don't understand, try searching for the exception (and the exception's message).
+
 Explain what you have tried, what you expected to happened, but what happened instead. And always include:
 - The Smack version (e.g. obtained via `SmackConfiguration.getVersion()`)
 - The exception and the full stacktrace (if applicable). Note that some exceptions, e.g. plain SmackException or ExecutionException, wrap the causing exception. Make sure to take those into consideration.
