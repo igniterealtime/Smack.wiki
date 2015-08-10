@@ -29,10 +29,10 @@ Possible Savings
 Current min threads per XMPPTCPConnection + PingManager:
 Min: 6
 
--1 - Use NIO in XMPPTCPConnection, makes XMPPTCPconnection use one thread for read/write
--2 - use below data structure to replace `executorService` and `singleThreadedExecutorService`
--1 - Share remove callbacks service, i.e. make it static (and ensure that it doesn't block VM termination, use daemon threads)
--1 - Shared pingManager scheduled executor (and ensure that it doesn't block VM termination, use daemon threads, *also* ensure that it doesn't cause memory leaks, eventually use weak refs)
+- -1 - Use NIO in XMPPTCPConnection, makes XMPPTCPconnection use one thread for read/write
+- -2 - use below data structure to replace `executorService` and `singleThreadedExecutorService`
+- -1 - Share remove callbacks service, i.e. make it static (and ensure that it doesn't block VM termination, use daemon threads)
+- -1 - Shared pingManager scheduled executor (and ensure that it doesn't block VM termination, use daemon threads, *also* ensure that it doesn't cause memory leaks, eventually use weak refs)
 
 Achievable min threads: 1
 1x thread for XMPPTCPConnection NIO reader/writer
