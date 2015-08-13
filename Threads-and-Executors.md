@@ -18,7 +18,7 @@ Current Threads/Executors
 Thoughts
 ========
 
-- XMPPTCPConnection could use NIO and therefore use a single thread
+- XMPPTCPConnection could use NIO and therefore use a single thread. But needs to keep the bundle-and-defer feature.
 - sharing cachedExecutorService accross connections yields no benefit, as it's min core pool size is 0
 - remove callbacks service could eventually be shared
 - executorService's main (/only?) purpose is being a buffer, i.e. its queue. The other reason it exists is that it's core pool size is one, i.e. there is always one thread ready for work
