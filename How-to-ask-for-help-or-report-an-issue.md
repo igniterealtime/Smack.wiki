@@ -6,7 +6,7 @@ Explain what you have tried, what you expected to happened, but what happened in
 - A trace of the exchanged stream elements between client and server, which can be obtained by setting `SmackConfiguration.DEBUG` (`DEBUG_ENABLED` in older Smack versions) to `true`.
 - The **relevant** code parts (please do not post whole source files!)
 
-Please **do not** post textual information as screenshot. Note that the stacktrace and the element trace may contain sensible information that you may want to obfuscate.
+Please **do not** provide textual information as screenshot. Note that the stacktrace and the element trace may contain sensible information that you may want to obfuscate.
 
 You may also want to take a look at 
 
