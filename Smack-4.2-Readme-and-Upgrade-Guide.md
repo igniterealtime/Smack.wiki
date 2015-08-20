@@ -1,0 +1,142 @@
+Smack 4.2 Readme and Upgrade Guide
+==================================
+
+Smack 4.2 is the upcoming release of Smack. This is an early draft version of this document.
+ 
+API Changes
+-----------
+
+**Warning:** This list may not be complete
+
+- Use jxmpp-jid, and Jid types
+- Rewrote the PEP API to use the existing PubSub API
+ 
+Including Smack 4.2 into your project
+=====================================
+
+Smack 4.2 provides two artifacts as entry points that you can refer to when including Smack in your project: smack-java7 and smack-android. **A typical Smack setup may also want to additional declare dependencies on smack-tcp, smack-extensions and smack-experimental**
+
+
+Projects that target a JVM supporting Java7
+-------------------------------------------
+
+### With Gradle
+
+```groovy
+repositories {
+  maven {
+    url 'https://oss.sonatype.org/content/repositories/snapshots'
+  }
+  mavenCentral()
+}
+dependencies {
+   compile "org.igniterealtime.smack:smack-java7:4.2.0"
+   // Optional for XMPPTCPConnection
+   compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+   // Optional for XMPP-IM (RFC 6121) support (Roster, Threaded Chats, …)
+   compile "org.igniterealtime.smack:smack-im:4.2.0"
+   // Optional for XMPP extensions support
+   compile "org.igniterealtime.smack:smack-extensions:4.2.0"
+}
+```
+
+### With Maven
+
+```xml
+<dependency>
+        <groupId>org.igniterealtime.smack</groupId>
+        <artifactId>smack-java7</artifactId>
+        <version>4.2.0</version>
+</dependency>
+<dependency>
+        <groupId>org.igniterealtime.smack</groupId>
+        <artifactId>smack-tcp</artifactId>
+        <version>4.2.0</version>
+</dependency>
+<dependency>
+        <groupId>org.igniterealtime.smack</groupId>
+        <artifactId>smack-im</artifactId>
+        <version>4.2.0</version>
+</dependency>
+<dependency>
+        <groupId>org.igniterealtime.smack</groupId>
+        <artifactId>smack-extensions</artifactId>
+        <version>4.2.0</version>
+</dependency>
+```
+
+### With Ivy
+
+```xml
+<dependency org="org.igniterealtime.smack" name="smack-java7" rev="4.2.0"/>
+<dependency org="org.igniterealtime.smack" name="smack-tcp" rev="4.2.0"/>
+<dependency org="org.igniterealtime.smack" name="smack-extensions" rev="4.2.0"/>
+```
+
+Projects that target Android
+----------------------------
+
+### With Gradle
+
+```groovy
+repositories {
+  maven {
+    url 'https://oss.sonatype.org/content/repositories/snapshots'
+  }
+  mavenCentral()
+}
+```
+
+#### Smack configuration with smack-extensions for XMPP over TCP
+
+```groovy
+dependencies {
+  compile "org.igniterealtime.smack:smack-android-extensions:4.2.0"
+  compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+}
+```
+
+#### Minimal Smack configuration for XMPP over TCP
+
+```groovy
+dependencies {
+  compile "org.igniterealtime.smack:smack-android:4.2.0"
+  compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+}
+```
+
+#### Smack configuration with experimental extensions ([XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
+```groovy
+dependencies {
+  compile "org.igniterealtime.smack:smack-android-extensions:4.2.0"
+  compile "org.igniterealtime.smack:smack-experimental:4.2.0"
+  compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+}
+```
+
+Using Eclipse's Android Development Tools (ADT) Ant based build
+---------------------------------------------------------------
+
+We recommend using the [MavenToAndroidAnt Python3](https://github.com/Flowdalic/MavenToAndroidAnt) script to fetch the required artifacts from maven central. Use the following artifact definition file
+
+```
+org.igniterealtime.smack,smack-android,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-android-extensions,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-core,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-tcp,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-extensions,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-experimental,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-resolver-minidns,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-sasl-provided,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
+org.jxmpp,jxmpp-core,0.4.2-beta1,1357B01865B2503C18453D208CAC2A9678548E35
+org.jxmpp,jxmpp-util-cache,0.4.2-beta1,1357B01865B2503C18453D208CAC2A9678548E35
+de.measite.minidns,minidns,0.1.1,4677EF84C286721DA33C09C98D2028BA8AF1E192
+```
+ 
+and save it as `artifacts.csv`. Now run
+
+```
+getMavenArtifactsNg.py -f artifacts.csv -p <projectdir>
+```
+ 
+to let the script download and install the artifacts into your Android Ant project.
