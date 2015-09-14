@@ -9,13 +9,11 @@ Then
 3. Create the commit: `git ca -m "Smack <version>"`
 4. create a *signed* tag: `git tag -s <version>`
 
-Then 
+Then clean and release with
 
-clean the directory (`git clean -x -d -f`)
-
-Release with
-
-`gradle eclipse uploadArchives distributionZip install`
+```bash
+git clean -x -d -f && gradle eclipse uploadArchives distributionZip install
+```
 
 Note that only `uploadArchives` is required for the actual upload. But `eclipse`, `distributionZip` and `install` are usually a good idea to perform together with the upload.
 
