@@ -22,4 +22,4 @@ Then
 - Push branches and release tag
 - Stage and deploy on `oss.sonatype.org`
 - Upload to Ignite Realtime website
-- Post release announcement
+- Post release announcement. Don't forget the 'planetjabber' tag when posting.
