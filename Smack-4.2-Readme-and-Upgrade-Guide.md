@@ -1,7 +1,7 @@
 Smack 4.2 Readme and Upgrade Guide
 ==================================
 
-Smack 4.2 is the upcoming release of Smack. This is an early draft version of this document.
+Smack 4.2 is the upcoming release of Smack. This is an early draft version of this document. The scheduled and already fixed issue can be found in the [JIRA issue status for Smack 4.2](https://igniterealtime.org/issues/projects/SMACK/versions/12034).
 
 Noteworthy changes and important new features
 ---------------------------------------------
@@ -17,6 +17,10 @@ JXMPP's JID types provide an powerful yet simply to use abstraction over an XMPP
 ### Improved the Multi User Chat API
 
 The MUC API was improved allowing easy creation of rooms and joining them.
+
+### Support for SASL authzid
+
+Smack now supports SASL authzid.
 
 API Changes
 -----------
