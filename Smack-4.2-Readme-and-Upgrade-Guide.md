@@ -6,10 +6,18 @@ Smack 4.2 is the upcoming release of Smack. This is an early draft version of th
 Noteworthy changes and important new features
 ---------------------------------------------
 
+### Network operations become interruptible
+
+Methods invoking network operations and awaiting responses are now interruptible. This means you can interrupt the thread performing them in case they are take too long to complete.
+
 ### Use JXMPP's JID types
 
 JXMPP's JID types provide an powerful yet simply to use abstraction over an XMPP address (also called "JID"). This helps to minimize problems caused by using the wrong JID type or by the normalization applied to JIDs. To create a JID from a `CharSequence` (this includes `String`) simply use `JidCreate.from(charSequence)`.
- 
+
+### Improved the Multi User Chat API
+
+The MUC API was improved allowing easy creation of rooms and joining them.
+
 API Changes
 -----------
 
