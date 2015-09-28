@@ -2,6 +2,13 @@ Smack 4.2 Readme and Upgrade Guide
 ==================================
 
 Smack 4.2 is the upcoming release of Smack. This is an early draft version of this document.
+
+Noteworthy changes and important new features
+---------------------------------------------
+
+### Use JXMPP's JID types
+
+JXMPP's JID types provide an powerful yet simply to use abstraction over an XMPP address (also called "JID"). This helps to minimize problems caused by using the wrong JID type or by the normalization applied to JIDs. To create a JID from a `CharSequence` (this includes `String`) simply use `JidCreate.from(charSequence)`.
  
 API Changes
 -----------
