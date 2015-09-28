@@ -6,7 +6,7 @@ Smack 4.2 is the upcoming release of Smack. This is an early draft version of th
 Noteworthy changes and important new features
 ---------------------------------------------
 
-### Network operations become interruptible
+### Network operations became interruptible
 
 Methods invoking network operations and awaiting responses are now interruptible. This means you can interrupt the thread performing them in case they are take too long to complete.
 
