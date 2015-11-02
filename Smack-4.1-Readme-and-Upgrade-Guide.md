@@ -28,7 +28,7 @@ API Changes
 - ConnectionConfiguration uses the builder pattern
 - FormField.getType and Form.getType became Enums. Watch out for broken comparisons like `formField.getType().equals("hidden"`)
 - Packet became a deprecated interface. Use the new Stanza class and getStanzaId instead of getPacketID
-- Roster now follows the Manager pattern (use Roster.instanceFor to obtain an instance, no more XMPPConnection.getRoster)
+- Roster now follows the Manager pattern (use `Roster.getInstanceFor(XMPPConnection)` to obtain an instance, `XMPPConnection.getRoster()` is no longer available)
 - ConnectionListener.authenticated adds a new boolean parameter *resumed*
 - XMPPTCPConnection.addStanzaAcknowledgedListener does not throw StreamManagementNotEnabledException anymore - use XMPPTCPConnection.isSmEnabled
 - Use ConnectionConfiguration.Builder.allowEmptyOrNullUsernames if you use SASL EXTERNAL
