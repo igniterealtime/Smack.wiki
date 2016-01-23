@@ -5,9 +5,10 @@ Check that
 Then 
 
 1. Copy the Changelog from Bamboo into `resources/releasedocs/changelog.html`
-2. set the version in `version.gradle`
-3. Create the commit: `git ca -m "Smack <version>"`
-4. create a *signed* tag: `git tag -s <version>`
+2. Set the version in `version.gradle`
+3. export SMACK_VERSION=<version>
+3. Create the commit: `git ca -m "Smack $SMACK_VERSION"`
+4. create a *signed* tag: `git tag -s $SMACK_VERSION`
 
 Then clean and release with
 
