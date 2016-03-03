@@ -33,7 +33,7 @@ Take care of Smack's BOSH code and jBOSH
 **Difficulty**: hard
 **Tags**: Java, BOSH, GSOC
 
-Smack's BOSH code and the jBOSH library where written ~2009. Development stopped two years later. The code was not written with Android in mind. The aSmack project needed to apply heavy patches to Smack's BOSH code and jBOSH in order to get it running on Android. All patches have now been included into Smack and jBOSH.
+Smack's BOSH code and the jBOSH library were written ~2009. Development stopped two years later. The code was not written with Android in mind. The aSmack project needed to apply heavy patches to Smack's BOSH code and jBOSH in order to get it running on Android. All patches have now been included into Smack and jBOSH.
 
 The code still has some rough edges. For example jBOSH's unit test's are non-deterministic, they fail occasionally.
 
@@ -56,7 +56,7 @@ Improve/Rewrite PubSub and PEP implementation
 **Difficulty**: hard
 **Tags**: Java, PubSub, GSOC
 
-Currently PubSub and PEP don't share any code, as they where written indepently from each other.
+Currently PubSub and PEP don't share any code, as they were written indepently from each other.
 But since PEP is a subset of PubSub, it should use Smack's PubSub API ([SMACK-416](https://igniterealtime.org/issues/browse/SMACK-416)).
 
 
@@ -74,7 +74,7 @@ Bundled XMPP service for the integration tests
 **Tags**: Java, XMPP Server, Integration Test
 
 Create an embedded test environment. For example Apache Camel uses Vysper, a Java based XMPP server, for their integration tests. But other solutions are conceivable. Prosody is an interesting candidate, because it does support Stream Management (XEP-198).
-The embedded test environment should pull, i.e. download, all requirement components and set them up in an throw away environment, so that it can get deleted after the integration tests where run.
+The embedded test environment should pull, i.e. download, all requirement components and set them up in an throw away environment, so that it can get deleted after the integration tests were run.
 
 Transform XMPP data classes to follow the guidelines
 ----------------------------------------------------
