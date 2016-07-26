@@ -1,10 +1,7 @@
-Smack 4.2 Readme and Upgrade Guide
-==================================
-
 Smack 4.2 is the upcoming release of Smack. This is an early draft version of this document. The scheduled and already fixed issue can be found in the [JIRA issue status for Smack 4.2](https://igniterealtime.org/issues/projects/SMACK/versions/12034).
 
 Noteworthy changes and important new features
----------------------------------------------
+=============================================
 
 ### Network operations became interruptible
 
@@ -159,3 +156,12 @@ getMavenArtifactsNg.py -f artifacts.csv -p <projectdir>
 ```
  
 to let the script download and install the artifacts into your Android Ant project.
+
+What to do if there are any issues with this Smack version?
+===========================================================
+
+Please have a look at
+
+https://github.com/igniterealtime/Smack/wiki/How-to-ask-for-help,-report-an-issue-and-possible-solve-the-problem-yourself
+
+Please report bugs in the "Smack Developers" forum. The IRC channel `#smack` on freenode can be used to discuss Smack and to ask for help.
