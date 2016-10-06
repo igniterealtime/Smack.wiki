@@ -9,10 +9,9 @@ Alternative One
 - 2 year support phase
 
 
-Alternative Two
-
-- 1 year alpha/beta phase
-- branch codephase
-- 6 month release candidate phase (no mor changes besides bugfixes)
-- release
-- 2 year support phase
+| Quartal | Alpha | Beta | RC   | Stable |
+|---------|-------|------|------|--------|
+| 2016-Q4 |  -    | 4.2  |  -   | 4.1    |
+| 2017-Q1 |  4.3  |  -   | 4.2  | 4.1    |
+| 2017-Q2 |  4.3  |  -   |  -   | 4.2    |
+| 2017-Q3 |  4.3  |  -   |  -   | 4.2    |
