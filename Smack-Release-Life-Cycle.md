@@ -3,10 +3,10 @@ Alternative One
 - 1 year alpha phase
 - branch codebase
 - 3 month beta phase (some changes possible)
-- merge to master if there where changes
+- merge beta branch into master (if there where changes)
 - 3 month release candidate phase (no more changes besides bugfixes)
 - release
-- 2 year support phase
+- 1.5 year support phase
 
 
 | Quartal | Alpha | Beta | RC   | Stable | Old Stable |
