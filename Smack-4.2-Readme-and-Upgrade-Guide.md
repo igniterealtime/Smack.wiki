@@ -33,7 +33,7 @@ In previous versions of Smack, `ConnectionConfiguration.setHost(String)` could b
 
 ### Removed `loginAnonymously()`
 
-Use `ConnectionConfiguration.performSaslAnonymousAuthentication` instead.
+Use `ConnectionConfiguration.performSaslAnonymousAuthentication()` instead. Then simply call the zero argument variant of `login()`.
 
 Including Smack 4.2 into your project
 =====================================
