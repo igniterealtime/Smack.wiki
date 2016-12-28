@@ -26,7 +26,15 @@ API Changes
 
 - Use jxmpp-jid, and Jid types
 - Rewrote the PEP API to use the existing PubSub API
- 
+
+### Introduced `ConnectionConfiguration.setHostAddress(InetAddress)`
+
+In previous versions of Smack, `ConnectionConfiguration.setHost(String)` could be used to set the XMPP service's host IP address. This is no longer possible due to the added DNSSEC support. You have to use  the new connection configuration `ConnectionConfiguration.setHostAddress(InetAddress)` instead.
+
+### Removed `loginAnonymously()`
+
+Use `ConnectionConfiguration.performSaslAnonymousAuthentication` instead.
+
 Including Smack 4.2 into your project
 =====================================
 
