@@ -7,8 +7,10 @@ Service name         | XMPP domain        | XMPP domain is more verbose
 PacketFilter         | StanzaMatcher      | Filter is ambiguous: Does the filter withhold or pass?
 
 
+```text
                                                        XMPPStream
 
                      XmppC2SStream                     (XmppS2CStream)                     (XmppS2SStream)
 
 XmppClientTcpConnection         XmppClientBoshConnection
+```
