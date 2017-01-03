@@ -3,6 +3,10 @@ Smack 4.2 is the upcoming release of Smack. This is an early draft version of th
 Noteworthy changes and important new features
 =============================================
 
+### Experimental support for DNSSEC
+
+Experimental support for DNSSEC was added. For more information, have a look at the [documentation](https://github.com/igniterealtime/Smack/blob/master/documentation/dnssec.md).
+
 ### Network operations became interruptible
 
 Methods invoking network operations and awaiting responses are now interruptible. This means you can interrupt the thread performing them in case they are take too long to complete.
@@ -24,11 +28,6 @@ API Changes
 
 **Warning:** This list may not be complete
 
-- Use jxmpp-jid, and Jid types
-- Rewrote the PEP API to use the existing PubSub API
-- Renamed `processPacket(Stanza)` to `processStanza(Stanza)`
-- Renamed `PacketCollector` to `StanzaCollector`
-
 ### Introduced `ConnectionConfiguration.setHostAddress(InetAddress)`
 
 In previous versions of Smack, `ConnectionConfiguration.setHost(String)` could be used to set the XMPP service's host IP address. This is no longer possible due to the added DNSSEC support. You have to use  the new connection configuration `ConnectionConfiguration.setHostAddress(InetAddress)` instead.
@@ -36,6 +35,12 @@ In previous versions of Smack, `ConnectionConfiguration.setHost(String)` could b
 ### Removed `loginAnonymously()`
 
 Use `ConnectionConfiguration.performSaslAnonymousAuthentication()` instead. Then simply call the zero argument variant of `login()`.
+
+### Further API additions/changes/removals and improvements
+
+- Rewrote the PEP API to use the existing PubSub API
+- Renamed `processPacket(Stanza)` to `processStanza(Stanza)`
+- Renamed `PacketCollector` to `StanzaCollector`
 
 Including Smack 4.2 into your project
 =====================================
@@ -146,17 +151,25 @@ Using Eclipse's Android Development Tools (ADT) Ant based build
 We recommend using the [MavenToAndroidAnt Python3](https://github.com/Flowdalic/MavenToAndroidAnt) script to fetch the required artifacts from maven central. Use the following artifact definition file
 
 ```
-org.igniterealtime.smack,smack-android,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-android-extensions,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-core,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-tcp,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-extensions,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-experimental,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-resolver-minidns,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.igniterealtime.smack,smack-sasl-provided,4.1.1,1357B01865B2503C18453D208CAC2A9678548E35
-org.jxmpp,jxmpp-core,0.4.2-beta1,1357B01865B2503C18453D208CAC2A9678548E35
-org.jxmpp,jxmpp-util-cache,0.4.2-beta1,1357B01865B2503C18453D208CAC2A9678548E35
-de.measite.minidns,minidns,0.1.1,4677EF84C286721DA33C09C98D2028BA8AF1E192
+smackVersion=4.2.0-rc1
+jxmppVersion=0.5.0
+minidnsVersion=0.2.0
+org.igniterealtime.smack,smack-android,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-android-extensions,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-core,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-im,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-tcp,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-extensions,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-experimental,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-resolver-minidns,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.igniterealtime.smack,smack-sasl-provided,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.jxmpp,jxmpp-core,$jxmppVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.jxmpp,jxmpp-util-cache,$jxmppVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.jxmpp,jxmpp-jid,$jxmppVersion,1357B01865B2503C18453D208CAC2A9678548E35
+de.measite.minidns,minidns-core,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
+de.measite.minidns,minidns-iterative-resolver,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
+de.measite.minidns,minidns-dnssec,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
+de.measite.minidns,minidns-hla,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
 ```
  
 and save it as `artifacts.csv`. Now run
