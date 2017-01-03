@@ -8,9 +8,9 @@ PacketFilter         | StanzaMatcher      | Filter is ambiguous: Does the filter
 
 
 ```text
-                                                       XMPPStream
+                                            XMPPStream
 
-                     XmppC2SStream                     (XmppS2CStream)                     (XmppS2SStream)
+                     XmppC2SStream             (XmppS2CStream)    (XmppS2SStream)   (XMPPComponentStream)
 
 XmppClientTcpConnection         XmppClientBoshConnection
 ```
