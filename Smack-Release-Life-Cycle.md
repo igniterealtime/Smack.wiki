@@ -1,6 +1,4 @@
-Alternative One
-
-- 1 year alpha phase
+- 1 year alpha phase (the "merge window")
 - branch codebase
 - 3 month beta phase (some changes possible)
 - merge beta branch into master (if there where changes)
