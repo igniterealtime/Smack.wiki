@@ -1,4 +1,4 @@
-Smack 4.2 is the upcoming release of Smack. This is an early draft version of this document. The scheduled and already fixed issue can be found in the [JIRA issue status for Smack 4.2](https://igniterealtime.org/issues/projects/SMACK/versions/12034).
+Smack 4.2 is the upcoming release of Smack. The scheduled and already fixed issue can be found in the [JIRA issue status for Smack 4.2](https://igniterealtime.org/issues/projects/SMACK/versions/12034).
 
 Noteworthy changes and important new features
 =============================================
