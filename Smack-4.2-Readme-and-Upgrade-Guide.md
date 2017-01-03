@@ -26,6 +26,8 @@ API Changes
 
 - Use jxmpp-jid, and Jid types
 - Rewrote the PEP API to use the existing PubSub API
+- Renamed `processPacket(Stanza)` to `processStanza(Stanza)`
+- Renamed `PacketCollector` to `StanzaCollector`
 
 ### Introduced `ConnectionConfiguration.setHostAddress(InetAddress)`
 
