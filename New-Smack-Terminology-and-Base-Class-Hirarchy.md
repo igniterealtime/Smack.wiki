@@ -6,12 +6,13 @@ PacketExtension      | Extension Element (Smack 4.2) | So is packet extension
 Service name         | XMPP domain (Smack 4.2)       | XMPP domain is more verbose
 PacketFilter         | StanzaMatcher (Smack 4.3)     | Filter is ambiguous: Does the filter withhold or pass?
 
-New class hirarchy (Smack 4.3)
+New class hierarchy (Smack 4.3)
 
 ```text
                                             XmppStream
 
-               XmppClientConnection             (XmppS2CStream)    (XmppS2SStream)   (XmppComponentStream)
+               XmppClientConnection             (XmppS2cConnection)    (XmppS2sConnection)   (XmppComponentConnection)
+               [a XMPP C2S stream]
 
 XmppClientTcpConnection         XmppClientBoshConnection
 ```
