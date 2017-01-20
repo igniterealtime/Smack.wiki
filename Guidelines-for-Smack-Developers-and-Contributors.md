@@ -266,13 +266,14 @@ Potentially long-running and blocking methods should always state in the documen
 Exception handling
 ------------------
 
-If your code raises exceptions related to an XMPP error (e.g. erroneous responses, stanza reply timeout, IO exception) you may want to rethrow this exception as an SmackException. To do this use the constructor of SmackException that allows you to wrap the causing exception and add a message to it. Do not add the cause by concatenating the exceptions message to the message string.
+Since Smack is a network API, most methods throw the following excpetions:
 
-```java
-throw new SmackException("something went wrong: " + e.getMessage());
-```
- 
-Instead wrap the Exception:
+- `XMPPException.XMPPErrorException` - In case an XMPP protocol error occurs
+- `SmackException.NotConnectedException` - In case the connection is not or no longer connected
+- `SmackException.NoResponseException` - In case there was no response to our request after the reply timeout
+- `InterruptedException` - In case the thread calling the method got interrupted
+
+But sometimes you need to use methods which do not throw any type of subtype of those exceptions. In this case, wrap the Exception into a `SmackException` like this: 
 
 ```java
 try {
