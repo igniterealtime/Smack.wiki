@@ -261,8 +261,7 @@ Documentation
 -------------
 
 At least all public methods should be fully documented including the JavaDoc Tags for the parameters, the return value and possible exceptions.
-Potentially long-running and blocking methods should always state in the documentation that they are blocking.
- 
+
 Exception handling
 ------------------
 
