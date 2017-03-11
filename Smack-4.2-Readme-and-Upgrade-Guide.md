@@ -1,6 +1,6 @@
 Smack 4.2 is the upcoming release of Smack. The scheduled and already fixed issue can be found in the [JIRA issue status for Smack 4.2](https://igniterealtime.org/issues/projects/SMACK/versions/12034).
 
-Noteworthy changes and important new features
+Notable changes and important new features
 =============================================
 
 ### Experimental support for DNSSEC
@@ -151,9 +151,9 @@ Using Eclipse's Android Development Tools (ADT) Ant based build
 We recommend using the [MavenToAndroidAnt Python3](https://github.com/Flowdalic/MavenToAndroidAnt) script to fetch the required artifacts from maven central. Use the following artifact definition file
 
 ```
-smackVersion=4.2.0-rc1
+smackVersion=4.2.0
 jxmppVersion=0.5.0
-minidnsVersion=0.2.0
+minidnsVersion=0.2.1
 org.igniterealtime.smack,smack-android,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.igniterealtime.smack,smack-android-extensions,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.igniterealtime.smack,smack-core,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
