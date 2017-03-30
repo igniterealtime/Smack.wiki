@@ -1,14 +1,17 @@
 
 ```
                IM App / GPLv3
-             /               \
-           /                   \
+              /            \
+             / (A)           \ (B)
+           ↙                   ↘
 smack / APLv2  <-------  smack-omemo-signal / GPLv3
-                                  ^
-                                  |
+                  (C)             |
+                                  ↓ (D)
                        libsignal-protocol-java / GPLv3
 ```
 
-GPLv3: GNU Public License, Version 3.0
-APLv2: Apache License, Version 2.0
-X <- Y: X uses Y
+Since the Free Software Foundation considers the Apache License, Version 2.0 to be a free software license, compatible with version 3 of the GPL. 
+Legend:
+- GPLv3: GNU Public License, Version 3.0
+- APLv2: Apache License, Version 2.0
+- X <- Y: X uses Y
