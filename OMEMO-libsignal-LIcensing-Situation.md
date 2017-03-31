@@ -1,6 +1,6 @@
 
 ```
-               IM App / GPLv3
+               IM App / GPLv3 and APLv2 compatible license
               /            \
              / (A)           \ (B)
            ↙                   ↘
