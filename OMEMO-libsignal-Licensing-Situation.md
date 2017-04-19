@@ -23,4 +23,4 @@ Unfortunately the GPLv3 is incomaptible with the APLv2, so applications using GP
 Legend:
 - [GPLv3](https://www.gnu.org/licenses/gpl.html): GNU Public License, Version 3.0
 - [APLv2](https://www.apache.org/licenses/LICENSE-2.0): Apache License, Version 2.0
-- X <- Y: X uses Y
+- X ← Y: X uses Y
