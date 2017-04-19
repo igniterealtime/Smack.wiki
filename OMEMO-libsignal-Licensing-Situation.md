@@ -3,12 +3,12 @@
                IM App / GPLv3 *and* APLv2 compatible license
               /            \
              / (A)           \ 
-           ↙                   \ (B)
-       smack / APLv2 <----       \
+           ↙                  \ (B)
+       smack / APLv2 ←---        \
           ↗             (C)\      \
          /                    \     \
         ↙                       \    ↘
-   smack-omemo / APLv2 <------- smack-omemo-signal / GPLv3
+   smack-omemo / APLv2 ←------ smack-omemo-signal / GPLv3
                           (D)     ↑
                                   ↓ (E)
                        libsignal-protocol-java / GPLv3
