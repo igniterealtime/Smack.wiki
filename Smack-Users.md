@@ -1,5 +1,5 @@
 The following Projects use Smack:
------------------------------------------------
+
 | Name                  | Description         |
 -----------------------------------------------
 | openHAB               |                     |
@@ -9,4 +9,3 @@ The following Projects use Smack:
 | Kontalk               |                     |
 | Xabber                |                     |
 | Yaxim                 |                     |
-------------------------------------------------
