@@ -1,9 +1,6 @@
-- `org.jivesoftware.smackx.bytestreams.socks5.InitiationListenerTest > shouldRespondWithError FAILED`
-    `org.mockito.exceptions.verification.WantedButNotInvoked at InitiationListenerTest.java:100`
+- `org.jivesoftware.smackx.bytestreams.socks5.InitiationListenerTest`
 
-- `org.jivesoftware.smackx.bytestreams.socks5.InitiationListenerTest > shouldInvokeAllRequestsListenerIfUserListenerExists FAILED`
-    `org.mockito.exceptions.verification.WantedButNotInvoked at InitiationListenerTest.java:262`
-
+   Has a `Thread.sleep(200)` which should be replaced with a proper synchronization primitive.
 
 - org.jivesoftware.smackx.bytestreams.socks5.Socks5ClientForInitiatorTest > shouldSuccessfullyConnectThroughLocalSocks5Proxy FAILED
     org.jivesoftware.smack.SmackException at Socks5ClientForInitiatorTest.java:178
