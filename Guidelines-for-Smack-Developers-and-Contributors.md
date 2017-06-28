@@ -468,7 +468,7 @@ The following resources are also helpful to create good git commits:
 
 - [ProGit Book - 5.2 Distributed Git - Contributing to a Project](http://git-scm.com/book/ch5-2.html)
 - [OpenStack Git Commit Good Practice](https://wiki.openstack.org/wiki/GitCommitMessages)
-- [Linux Kernel - Submitting Patches](https://www.kernel.org/doc/Documentation/SubmittingPatches)
+- [Linux Kernel - Submitting Patches](https://www.kernel.org/doc/Documentation/process/submitting-patches.rst)
 - [Git - Submitting Patches](https://raw.github.com/git/git/master/Documentation/SubmittingPatches)
  
 Once your code is written, committed to your branch and tested (run the unit tests!) you can send a pull request against the main repository. Do not ask for your branch to get pulled into master! Instead create a pull request for the same branch name that you used.
