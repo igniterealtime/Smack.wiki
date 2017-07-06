@@ -5,7 +5,7 @@ If you are planning on writing patches for Smack to add new features, improve ex
  
 This document covers guidelines about the code style, some code rules you should be aware of, how to test your code and how to create and publish a patch.
  
-Besides the guidelines mentioned here, we recommend to read the excellent Kernel Guide to submit patches, which can be found at https://www.kernel.org/doc/Documentation/SubmittingPatches
+Besides the guidelines mentioned here, we recommend to read the excellent Kernel Guide to submit patches, which can be found at https://www.kernel.org/doc/Documentation/process/submitting-patches.rst
 
 Always remember the golden rule: **Don't get discouraged.  Re-submit!**
 
@@ -15,6 +15,8 @@ Development Quickstart
 Make yourself familiar with Smack. Read and explore `documentation/`. Also generate the current javadoc for the Smack version you are working with by calling `gradle javadocAll`.
 
 If you use eclipse, then `gradle eclipse` will create the project files for every Smack (sub)project and fetch the required dependencies. Just import Smack and all nested subprojects into eclipse after `gradle eclipse` did its job.
+
+Alternatively, if you use IntelliJ, you can use `gradle idea` to create an IntelliJ project that can be easily opened with the IDE.
  
 Code Style
 ==========
