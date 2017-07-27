@@ -1,0 +1,1 @@
+Some documentation for various functions of Smack can be found [here](https://github.com/igniterealtime/Smack/blob/master/documentation/index.md).
