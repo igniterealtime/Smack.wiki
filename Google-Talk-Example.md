@@ -17,7 +17,7 @@ import org.jxmpp.jid.impl.JidCreate;
 import java.io.IOException;
 
 public class Main {
-    private final static String GTALK_USER = "you@agido.com";
+    private final static String GTALK_USER = "you@gmail.com";
     // create new password: https://support.google.com/accounts/answer/185833?hl=en
     private final static String GTALK_PASS = "xxxxxxxxxxxxxxxx";
     // start main and have a look for all contact entries
