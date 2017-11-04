@@ -8,7 +8,8 @@ Then
 2. Set the version in `version.gradle`
 3. export SMACK_VERSION=<version>
 3. Create the commit: `git ca -m "Smack $SMACK_VERSION"`
-4. Then clean and prepare release with
+4. Create a *signed* tag: `git tag -s $SMACK_VERSION -m "Smack $SMACK_VERSION"`. It is important that the tag is created **before** the release is prepared and uploaded via gradle.
+5. Then clean and prepare release with
 
     ```bash
     git clean -x -d -f && gradle eclipse uploadArchives distributionZip install
@@ -16,7 +17,6 @@ Then
 
     Note that only `uploadArchives` is required for the actual upload. But `eclipse`, `distributionZip` and `install` are usually a good idea to perform together with the upload.
 
-5. Create a *signed* tag: `git tag -s $SMACK_VERSION -m "Smack $SMACK_VERSION"`
 6. Edit version.gradle and create follow up commit
 
 Then 
