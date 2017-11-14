@@ -12,7 +12,7 @@ Then
 5. Then clean and prepare release with
 
     ```bash
-    git clean -x -d -f && gradle eclipse uploadArchives distributionZip install
+    git clean -x -d -f && gradle --no-daemon eclipse uploadArchives distributionZip install
     ```
 
     Note that only `uploadArchives` is required for the actual upload. But `eclipse`, `distributionZip` and `install` are usually a good idea to perform together with the upload.
