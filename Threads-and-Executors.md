@@ -2,10 +2,10 @@ Current Threads/Executors
 =========================
 
 **AbstractXMPPConnection**
-- `executorService` (ThreadPoolExecutor, minSize=1, maxSize=1) used to invoke collectors and eventually a singleThreadedExecutor for listeners, has a queue size of 100
 - `removeCallbacksService` (SingleThreadedScheduledExecutor, minSize=1, maxSize=1) used to remove pending callbacks after a timeout
 - `cachedExecutorService` (CachedThreadPool, minSize=0, maxSize=inf) used for Smack's asyncGo() API, which includes async listeners
-- `singleThreadedExecutorService` (SingleThreadExecutor, minSize=1, maxSize=1) used to invoke listeners, TODO queue size?
+- `singleThreadedExecutorService` (SingleThreadExecutor, minSize=1, maxSize=1) used to invoke listeners, queue size Integer.MAX_INT, **minSize set to '0' in Smack 4.2.4**
+- **Removed in Smack 4.2.4** `executorService` (ThreadPoolExecutor, minSize=1, maxSize=1) used to invoke collectors and eventually a singleThreadedExecutor for listeners, has a queue size of 100
 
 **XMPPTCPConnection**
 - reader thread
