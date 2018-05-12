@@ -10,6 +10,9 @@ Notable changes and important new features
 API Changes
 -----------
 
+- Renamed XMPPError to StanzaError
+- toXml() now takes a String argument
+
 **Warning:** This list may not be complete
 
 
