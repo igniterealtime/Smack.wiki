@@ -12,6 +12,7 @@ API Changes
 
 - Renamed XMPPError to StanzaError
 - toXml() now takes a String argument
+- Changed type of FormField values from String to CharSequence
 
 **Warning:** This list may not be complete
 
