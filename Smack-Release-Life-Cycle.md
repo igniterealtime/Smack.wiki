@@ -1,3 +1,5 @@
+Note: This plan is subject to change. No guarantees are given about the availability of a release.
+
 - 1 year alpha phase (the "merge window")
 - branch codebase
 - 3 month beta phase (some changes possible)
