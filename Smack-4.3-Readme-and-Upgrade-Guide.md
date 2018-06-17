@@ -1,6 +1,6 @@
 **This is a Draft and Work in Progress!**
 
-Smack 4.3 is the upcoming stable release of Smack. The full list of fixed issue and improvements can be found in the JIRA release notes for Smack 4.3 (TODO).
+Smack 4.3 is the upcoming stable release of Smack. The full list of fixed issue and improvements can be found in the Ignite's [JIRA](issues.igniterealtime.org).
 
 Notable changes and important new features
 =============================================
@@ -41,11 +41,11 @@ repositories {
 dependencies {
    compile "org.igniterealtime.smack:smack-java7:4.2.0"
    // Optional for XMPPTCPConnection
-   compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+   compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
    // Optional for XMPP-IM (RFC 6121) support (Roster, Threaded Chats, …)
-   compile "org.igniterealtime.smack:smack-im:4.2.0"
+   compile "org.igniterealtime.smack:smack-im:4.3.0-rc1"
    // Optional for XMPP extensions support
-   compile "org.igniterealtime.smack:smack-extensions:4.2.0"
+   compile "org.igniterealtime.smack:smack-extensions:4.3.0-rc1"
 }
 ```
 
@@ -55,31 +55,31 @@ dependencies {
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-java7</artifactId>
-        <version>4.2.0</version>
+        <version>4.3.0-rc1</version>
 </dependency>
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-tcp</artifactId>
-        <version>4.2.0</version>
+        <version>4.3.0-rc1</version>
 </dependency>
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-im</artifactId>
-        <version>4.2.0</version>
+        <version>4.3.0-rc1</version>
 </dependency>
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-extensions</artifactId>
-        <version>4.2.0</version>
+        <version>4.3.0-rc1</version>
 </dependency>
 ```
 
 ### With Ivy
 
 ```xml
-<dependency org="org.igniterealtime.smack" name="smack-java7" rev="4.2.0"/>
-<dependency org="org.igniterealtime.smack" name="smack-tcp" rev="4.2.0"/>
-<dependency org="org.igniterealtime.smack" name="smack-extensions" rev="4.2.0"/>
+<dependency org="org.igniterealtime.smack" name="smack-java7" rev="4.3.0-rc1"/>
+<dependency org="org.igniterealtime.smack" name="smack-tcp" rev="4.3.0-rc1"/>
+<dependency org="org.igniterealtime.smack" name="smack-extensions" rev="4.3.0-rc1"/>
 ```
 
 Projects that target Android
@@ -100,8 +100,8 @@ repositories {
 
 ```groovy
 dependencies {
-  compile "org.igniterealtime.smack:smack-android-extensions:4.2.0"
-  compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+  compile "org.igniterealtime.smack:smack-android-extensions:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
 }
 ```
 
@@ -109,17 +109,17 @@ dependencies {
 
 ```groovy
 dependencies {
-  compile "org.igniterealtime.smack:smack-android:4.2.0"
-  compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+  compile "org.igniterealtime.smack:smack-android:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
 }
 ```
 
 #### Smack configuration with experimental extensions ([XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
 ```groovy
 dependencies {
-  compile "org.igniterealtime.smack:smack-android-extensions:4.2.0"
-  compile "org.igniterealtime.smack:smack-experimental:4.2.0"
-  compile "org.igniterealtime.smack:smack-tcp:4.2.0"
+  compile "org.igniterealtime.smack:smack-android-extensions:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-experimental:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
 }
 ```
 
@@ -129,9 +129,10 @@ Using Eclipse's Android Development Tools (ADT) Ant based build
 We recommend using the [MavenToAndroidAnt Python3](https://github.com/Flowdalic/MavenToAndroidAnt) script to fetch the required artifacts from maven central. Use the following artifact definition file
 
 ```
-smackVersion=4.2.0
-jxmppVersion=0.5.0
-minidnsVersion=0.2.1
+smackVersion=4.3.0-rc1
+jxmppVersion=0.6.2
+minidnsVersion=0.3.0
+bouncycastleVersion=1.57
 org.igniterealtime.smack,smack-android,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.igniterealtime.smack,smack-android-extensions,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.igniterealtime.smack,smack-core,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
@@ -144,10 +145,13 @@ org.igniterealtime.smack,smack-sasl-provided,$smackVersion,1357B01865B2503C18453
 org.jxmpp,jxmpp-core,$jxmppVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.jxmpp,jxmpp-util-cache,$jxmppVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.jxmpp,jxmpp-jid,$jxmppVersion,1357B01865B2503C18453D208CAC2A9678548E35
-de.measite.minidns,minidns-core,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
-de.measite.minidns,minidns-iterative-resolver,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
-de.measite.minidns,minidns-dnssec,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
-de.measite.minidns,minidns-hla,$minidnsVersion,4677EF84C286721DA33C09C98D2028BA8AF1E192
+org.minidns,minidns-core,$minidnsVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.minidns,minidns-client,$minidnsVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.minidns,minidns-android21,$minidnsVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.minidns,minidns-iterative-resolver,$minidnsVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.minidns,minidns-dnssec,$minidnsVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.minidns,minidns-hla,$minidnsVersion,1357B01865B2503C18453D208CAC2A9678548E35
+org.bouncycastle,bcprov-jdk15on,$bouncycastleVersion,08F0AAB4D0C1A4BDDE340765B341DDB020FCB6AB
 ```
  
 and save it as `artifacts.csv`. Now run
