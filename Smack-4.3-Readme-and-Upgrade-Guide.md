@@ -1,6 +1,4 @@
-**This is a Draft and Work in Progress!**
-
-Smack 4.3 is the upcoming stable release of Smack. The full list of fixed issue and improvements can be found in the Ignite's [JIRA](issues.igniterealtime.org).
+The full list of fixed issue and improvements can be found in the Ignite's [JIRA](issues.igniterealtime.org).
 
 Notable changes and important new features
 =============================================
@@ -39,13 +37,13 @@ repositories {
   mavenCentral()
 }
 dependencies {
-   compile "org.igniterealtime.smack:smack-java7:4.2.0"
+   compile "org.igniterealtime.smack:smack-java7:4.3.0"
    // Optional for XMPPTCPConnection
-   compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
+   compile "org.igniterealtime.smack:smack-tcp:4.3.0"
    // Optional for XMPP-IM (RFC 6121) support (Roster, Threaded Chats, …)
-   compile "org.igniterealtime.smack:smack-im:4.3.0-rc1"
+   compile "org.igniterealtime.smack:smack-im:4.3.0"
    // Optional for XMPP extensions support
-   compile "org.igniterealtime.smack:smack-extensions:4.3.0-rc1"
+   compile "org.igniterealtime.smack:smack-extensions:4.3.0"
 }
 ```
 
@@ -55,31 +53,31 @@ dependencies {
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-java7</artifactId>
-        <version>4.3.0-rc1</version>
+        <version>4.3.0</version>
 </dependency>
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-tcp</artifactId>
-        <version>4.3.0-rc1</version>
+        <version>4.3.0</version>
 </dependency>
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-im</artifactId>
-        <version>4.3.0-rc1</version>
+        <version>4.3.0</version>
 </dependency>
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
         <artifactId>smack-extensions</artifactId>
-        <version>4.3.0-rc1</version>
+        <version>4.3.0</version>
 </dependency>
 ```
 
 ### With Ivy
 
 ```xml
-<dependency org="org.igniterealtime.smack" name="smack-java7" rev="4.3.0-rc1"/>
-<dependency org="org.igniterealtime.smack" name="smack-tcp" rev="4.3.0-rc1"/>
-<dependency org="org.igniterealtime.smack" name="smack-extensions" rev="4.3.0-rc1"/>
+<dependency org="org.igniterealtime.smack" name="smack-java7" rev="4.3.0"/>
+<dependency org="org.igniterealtime.smack" name="smack-tcp" rev="4.3.0"/>
+<dependency org="org.igniterealtime.smack" name="smack-extensions" rev="4.3.0"/>
 ```
 
 Projects that target Android
@@ -100,8 +98,8 @@ repositories {
 
 ```groovy
 dependencies {
-  compile "org.igniterealtime.smack:smack-android-extensions:4.3.0-rc1"
-  compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-android-extensions:4.3.0"
+  compile "org.igniterealtime.smack:smack-tcp:4.3.0"
 }
 ```
 
@@ -109,17 +107,17 @@ dependencies {
 
 ```groovy
 dependencies {
-  compile "org.igniterealtime.smack:smack-android:4.3.0-rc1"
-  compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-android:4.3.0"
+  compile "org.igniterealtime.smack:smack-tcp:4.3.0"
 }
 ```
 
 #### Smack configuration with experimental extensions ([XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
 ```groovy
 dependencies {
-  compile "org.igniterealtime.smack:smack-android-extensions:4.3.0-rc1"
-  compile "org.igniterealtime.smack:smack-experimental:4.3.0-rc1"
-  compile "org.igniterealtime.smack:smack-tcp:4.3.0-rc1"
+  compile "org.igniterealtime.smack:smack-android-extensions:4.3.0"
+  compile "org.igniterealtime.smack:smack-experimental:4.3.0"
+  compile "org.igniterealtime.smack:smack-tcp:4.3.0"
 }
 ```
 
@@ -129,10 +127,10 @@ Using Eclipse's Android Development Tools (ADT) Ant based build
 We recommend using the [MavenToAndroidAnt Python3](https://github.com/Flowdalic/MavenToAndroidAnt) script to fetch the required artifacts from maven central. Use the following artifact definition file
 
 ```
-smackVersion=4.3.0-rc1
+smackVersion=4.3.0
 jxmppVersion=0.6.2
-minidnsVersion=0.3.0
-bouncycastleVersion=1.57
+minidnsVersion=0.3.2
+bouncycastleVersion=1.59
 org.igniterealtime.smack,smack-android,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.igniterealtime.smack,smack-android-extensions,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
 org.igniterealtime.smack,smack-core,$smackVersion,1357B01865B2503C18453D208CAC2A9678548E35
