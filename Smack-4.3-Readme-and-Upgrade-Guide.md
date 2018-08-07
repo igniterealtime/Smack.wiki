@@ -101,6 +101,10 @@ dependencies {
   compile "org.igniterealtime.smack:smack-android-extensions:4.3.0"
   compile "org.igniterealtime.smack:smack-tcp:4.3.0"
 }
+
+configurations {
+	all*.exclude group: 'xpp3', module: 'xpp3'
+}
 ```
 
 #### Minimal Smack configuration for XMPP over TCP
@@ -110,6 +114,10 @@ dependencies {
   compile "org.igniterealtime.smack:smack-android:4.3.0"
   compile "org.igniterealtime.smack:smack-tcp:4.3.0"
 }
+
+configurations {
+	all*.exclude group: 'xpp3', module: 'xpp3'
+}
 ```
 
 #### Smack configuration with experimental extensions ([XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
@@ -118,6 +126,10 @@ dependencies {
   compile "org.igniterealtime.smack:smack-android-extensions:4.3.0"
   compile "org.igniterealtime.smack:smack-experimental:4.3.0"
   compile "org.igniterealtime.smack:smack-tcp:4.3.0"
+}
+
+configurations {
+	all*.exclude group: 'xpp3', module: 'xpp3'
 }
 ```
 
