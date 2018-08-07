@@ -21,7 +21,7 @@ API Changes
 Including Smack 4.3 into your project
 =====================================
 
-Smack 4.3 provides two artifacts as entry points that you can refer to when including Smack in your project: smack-java7 and smack-android. **A typical Smack setup may also want to additional declare dependencies on smack-tcp, smack-extensions and smack-experimental**
+Smack 4.3 provides two artifacts as entry points that you can refer to when including Smack in your project: smack-java7 and smack-android. **A typical Smack setup may also want to declare additional dependencies on smack-tcp, smack-extensions and smack-experimental**
 
 
 Projects that target a JVM supporting Java7
