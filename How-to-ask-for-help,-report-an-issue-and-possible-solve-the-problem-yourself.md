@@ -2,7 +2,7 @@ Before asking for help: Try searching with a internet search engine of your choi
 
 Explain what you have tried, what you expected to happened, but what happened instead. And always include:
 - The Smack version (e.g. obtained via `SmackConfiguration.getVersion()`)
-- The exception and the full stacktrace (if applicable). Note that some exceptions, e.g. plain SmackException or ExecutionException, wrap the causing exception. Make sure to take those into consideration.
+- The exception and the *full* stacktrace (if applicable). Note that some exceptions, e.g. plain SmackException or ExecutionException, wrap the causing exception. Make sure to take those into consideration.
 - An XMPP trace of the exchanged stream elements between client and server, which can be obtained by setting `SmackConfiguration.DEBUG` (`DEBUG_ENABLED` in older Smack versions) to `true`.
 - The **relevant** code parts (please do not post whole source files!)
 
