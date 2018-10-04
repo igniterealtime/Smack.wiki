@@ -2,9 +2,9 @@ Note: **This plan is subject to change. No guarantees are given about the availa
 
 - 1 year alpha phase (the "merge window")
 - branch codebase
-- 3 month beta phase (some changes possible)
+- 6 months beta phase (some changes possible)
 - merge beta branch into master (if there where changes)
-- 3 month release candidate phase (no more changes besides bugfixes)
+- 3 months release candidate phase (no more changes besides bugfixes)
 - release
 - 1.5 year support phase
 
@@ -20,10 +20,13 @@ Note: **This plan is subject to change. No guarantees are given about the availa
 | 2018-Q2 |  4.4. |  -   | 4.3  | 4.2    |  -         |
 | 2018-Q3 |  4.4. |  -   |  -   | 4.3    | 4.2        |
 | 2018-Q4 |  4.4  |  -   |  -   | 4.3    | 4.2        |
-| 2019-Q1 |  4.5  |  4.4 |  -   | 4.3    |  -         |
-| 2019-Q2 |  4.5  |  -   | 4.4  | 4.3    |  -         |
-| 2019-Q3 |  4.5  |  -   |  -   | 4.4    | 4.3        |
+| 2019-Q1 |    -  | 4.4  |  -   | 4.3    |  -         |
+| 2019-Q2 |    -  | 4.4  |  -   | 4.3    |  -         |
+| 2019-Q3 |  4.5  |  -   |  4.4 | 4.3    |  -         |
 | 2019-Q4 |  4.5  |  -   |  -   | 4.4    | 4.3        |
-| 2020-Q1 |  4.6  | 4.5  |  -   | 4.4    |  -         |
-| 2020-Q2 |  4.6  |  -   | 4.5  | 4.4    |  -         |
+| 2020-Q1 |  4.5  |  -   |  -   | 4.4    | 4.3        |
+| 2020-Q2 |  4.5  |  -   |  -   | 4.4    |  -         |
+| 2020-Q3 |   -   | 4.5  |  -   | 4.4    |  -         |
+| 2020-Q3 |   -   | 4.5  |  -   | 4.4    |  -         |
+| 2020-Q3 |  4.6  |  -   | 4.5  | 4.4    |  -         |
 | 2020-Q3 |  4.6  |  -   |  -   | 4.5    | 4.4        |
