@@ -31,7 +31,6 @@ API Changes
 * Add support for [XEP-0422: Message Fastening](https://xmpp.org/extensions/xep-0232.html)
 * Add support for [XEP-0424: Message Retraction](https://xmpp.org/extensions/xep-0424.html)
 * Add support for [XEP-0428: Fallback Indication](https://xmpp.org/extensions/xep-0428.html)
-* Add support for [XEP-0: ](https://xmpp.org/extensions/xep-0.html)
 
 
 Including Smack 4.4 into your project
