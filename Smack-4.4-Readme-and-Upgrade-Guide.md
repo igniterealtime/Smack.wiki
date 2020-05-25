@@ -3,10 +3,10 @@ The full list of fixed issue and improvements can be found in the Ignite's [JIRA
 Notable changes and important new features
 =============================================
 
-### Minimum required Android SDK level raised to 19 (Android 4.4 KitKat).
-### Applied builder pattern to messages and other stanzas.
-### Support for end-to-end encryption using [XEP-0373 - OpenPGP for XMPP](https://xmpp.org/extensions/xep-0373.html).
-### Introduce modular transport API.
+* Minimum required Android SDK level raised to 19 (Android 4.4 KitKat).
+* Applied builder pattern to messages and other stanzas.
+* Support for end-to-end encryption using [XEP-0373 - OpenPGP for XMPP](https://xmpp.org/extensions/xep-0373.html).
+* Introduce modular transport API.
 
 API Changes
 -----------
