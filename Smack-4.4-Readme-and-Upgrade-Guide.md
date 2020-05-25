@@ -4,21 +4,35 @@ Notable changes and important new features
 =============================================
 
 * Minimum required Android SDK level raised to 19 (Android 4.4 KitKat).
-* Applied builder pattern to messages and other stanzas.
-* Support for end-to-end encryption using [XEP-0373 - OpenPGP for XMPP](https://xmpp.org/extensions/xep-0373.html).
+* Applied builder pattern to messages, IQs and presences.
 * Introduce modular transport API.
+* Support for end-to-end encryption using [XEP-0373 - OpenPGP for XMPP](https://xmpp.org/extensions/xep-0373.html).
 
 API Changes
 -----------
 
-- Reworked Data-Form API by applying builder pattern.
+* Reworked Data-Form API by applying builder pattern.
 
 **Warning:** This list may not be complete
 
 
 ### Further API additions/changes/removals and improvements
 
-- XYZ
+* Add support for [XEP-0107: User Mood](https://xmpp.org/extensions/xep-0107.html)
+* Add support for [XEP-0118: UserTune](https://xmpp.org/extensions/xep-0118.html)
+* Add support for [XEP-0221: Data Forms Media Element](https://xmpp.org/extensions/xep-0221.html)
+* Add support for [XEP-0232: Software Information](https://xmpp.org/extensions/xep-0232.html)
+* Add support for [XEP-0315: Data Forms XML Element](https://xmpp.org/extensions/xep-0315.html)
+* Add support for [XEP-0328: JID Prep](https://xmpp.org/extensions/xep-0328.html)
+* Add support for [XEP-0350: Data Forms Geolocation Element](https://xmpp.org/extensions/xep-0350.html)
+* Add support for [XEP-0373: OpenPGP for XMPP](https://xmpp.org/extensions/xep-0373.html)
+* Add support for [XEP-0374: OpenPGP for XMPP: Instant Messaging](https://xmpp.org/extensions/xep-0374.html)
+* Add support for [XEP-0418: DNS Queries over XMPP (DoX)](https://xmpp.org/extensions/xep-0418.html)
+* Add support for [XEP-0422: Message Fastening](https://xmpp.org/extensions/xep-0232.html)
+* Add support for [XEP-0424: Message Retraction](https://xmpp.org/extensions/xep-0424.html)
+* Add support for [XEP-0428: Fallback Indication](https://xmpp.org/extensions/xep-0428.html)
+* Add support for [XEP-0: ](https://xmpp.org/extensions/xep-0.html)
+
 
 Including Smack 4.4 into your project
 =====================================
