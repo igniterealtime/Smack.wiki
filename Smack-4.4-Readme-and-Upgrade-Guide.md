@@ -98,6 +98,12 @@ dependencies {
 Projects that target Android
 ----------------------------
 
+Make sure to call
+```java
+AndroidSmackInitializer.initialize(Context);
+```
+once.
+
 ### With Gradle
 
 ```groovy
