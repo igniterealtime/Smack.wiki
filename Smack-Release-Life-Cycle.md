@@ -1,4 +1,4 @@
-Note: **This plan is subject to change and not a strict policy that is followed. It is a guidance No guarantees are given about the availability of a release.**
+Note: **This plan is subject to change and not a strict policy that is followed. It is a guidance No guarantees are given about the availability of a release.** For example, the Smack 4.4 release is currently delayed by 6 months.
 
 - 1 year alpha phase (the "merge window")
 - branch codebase
