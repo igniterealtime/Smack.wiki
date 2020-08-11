@@ -1,4 +1,4 @@
-Note: **This plan is subject to change. No guarantees are given about the availability of a release.**
+Note: **This plan is subject to change and not a strict policy that is followed. It is a guidance No guarantees are given about the availability of a release.**
 
 - 1 year alpha phase (the "merge window")
 - branch codebase
@@ -20,13 +20,13 @@ Note: **This plan is subject to change. No guarantees are given about the availa
 | 2018-Q2 |  4.4. |  -   | 4.3  | 4.2    |  -         |
 | 2018-Q3 |  4.4. |  -   |  -   | 4.3    | 4.2        |
 | 2018-Q4 |  4.4  |  -   |  -   | 4.3    | 4.2        |
-| 2019-Q1 |    -  | 4.4  |  -   | 4.3    |  -         |
-| 2019-Q2 |    -  | 4.4  |  -   | 4.3    |  -         |
-| 2019-Q3 |  4.5  |  -   |  4.4 | 4.3    |  -         |
-| 2019-Q4 |  4.5  |  -   |  -   | 4.4    | 4.3        |
-| 2020-Q1 |  4.5  |  -   |  -   | 4.4    | 4.3        |
+| 2019-Q1 |    -  |  -   |  -   | 4.3    |  -         |
+| 2019-Q2 |    -  |  -   |  -   | 4.3    |  -         |
+| 2019-Q3 |  4.5  | 4.4  |  -   | 4.3    |  -         |
+| 2019-Q4 |  4.5  | 4.4  |  -   | 4.4    | 4.3        |
+| 2020-Q1 |  4.5  |  -   |  4.4 | 4.4    | 4.3        |
 | 2020-Q2 |  4.5  |  -   |  -   | 4.4    |  -         |
-| 2020-Q3 |   -   | 4.5  |  -   | 4.4    |  -         |
-| 2020-Q3 |   -   | 4.5  |  -   | 4.4    |  -         |
-| 2020-Q3 |  4.6  |  -   | 4.5  | 4.4    |  -         |
-| 2020-Q3 |  4.6  |  -   |  -   | 4.5    | 4.4        |
+| 2020-Q3 |  4.5  |  -   |  -   | 4.4    |  -         |
+| 2020-Q3 |  4.5  |  -   |  -   | 4.4    |  -         |
+| 2020-Q3 |  -    | 4.5  |  -   | 4.4    |  -         |
+| 2020-Q3 |  -    | 4.5  |  -   | 4.5    | 4.4        |
