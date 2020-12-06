@@ -1,4 +1,4 @@
-The full list of fixed issue and improvements can be found in the Ignite's [JIRA](issues.igniterealtime.org).
+The full list of fixed issue and improvements can be found in the Ignite's [JIRA](https://igniterealtime.atlassian.net/projects/SMACK/versions/10198).
 
 Notable changes and important new features
 =============================================
@@ -7,6 +7,11 @@ Notable changes and important new features
 * Applied builder pattern to messages, IQs and presences.
 * Introduce modular transport API.
 * Support for end-to-end encryption using [XEP-0373 - OpenPGP for XMPP](https://xmpp.org/extensions/xep-0373.html).
+
+Licensing
+---------
+
+Starting with version 4.4.0, Smack includes a NOTICE file. Please refer to https://github.com/igniterealtime/Smack#license for the resulting requirements.
 
 API Changes
 -----------
@@ -36,7 +41,7 @@ API Changes
 Including Smack 4.4 into your project
 =====================================
 
-Smack 4.4 provides three artifacts as entry points that you can refer to when including Smack in your project: smack-java7, smack-java8-full and smack-android. **A typical Smack setup may also want to declare additional dependencies on smack-tcp, smack-extensions and smack-experimental, although this is not necessary when using the smack-java8-full**
+Smack 4.4 provides three artifacts as entry points that you can refer to when including Smack in your project: smack-java8, smack-java8-full and smack-android. **A typical Smack setup may also want to declare additional dependencies on smack-tcp, smack-extensions and smack-experimental, although this is not necessary when using the smack-java8-full**.
 
 
 Projects that target a JVM supporting Java7
@@ -141,7 +146,7 @@ configurations {
 }
 ```
 
-#### Smack configuration with experimental extensions ([XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
+#### Smack configuration with experimental extensions (e.g. [XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
 ```groovy
 dependencies {
   implementation "org.igniterealtime.smack:smack-android-extensions:4.4.0"
