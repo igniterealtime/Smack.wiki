@@ -4,15 +4,16 @@ Check that
 
 Then 
 
-1. Copy the Changelog from Bamboo into `resources/releasedocs/changelog.html`
-2. Set the version in `version.gradle`
-3. export SMACK_VERSION=<version>
+1. Copy the Changelog from JIRA into `resources/releasedocs/changelog.html`
+2. Set the version in `version`
+3. export SMACK_VERSION=$(cat version)
 3. Create the commit: `git commit -a -m "Smack $SMACK_VERSION"`
 4. Create a *signed* tag: `git tag -s $SMACK_VERSION -m "Smack $SMACK_VERSION"`. It is important that the tag is created **before** the release is prepared and uploaded via gradle.
 5. Then clean and prepare release with
 
     ```bash
-    git clean -x -d -f && gradle --no-daemon eclipse uploadArchives distributionZip install
+    git clean -x -d -f
+    gradle --no-parallel publish install
     ```
 
     Note that only `uploadArchives` is required for the actual upload. But `eclipse`, `distributionZip` and `install` are usually a good idea to perform together with the upload.
