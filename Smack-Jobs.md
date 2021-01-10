@@ -2,25 +2,6 @@ This is a list of open **unpaid** Jobs for Smack, i.e. work that could/should be
 If you are interested in helping open source development by taking one of these Jobs then please contact us in #smack (Freenode, IRC) before you start coding. It's important that we discuss the road-map and design of your project.
 Jobs tagged with "GSOC" are potential Google Summer of Code Projects (of course, only if we are accepted).
 
-Implement Jingle Filetransfer
-----------------------------
-**Difficulty**: hard
-**Tags**: Java, Jingle, GSOC
-
-Jingle Filetransfer provides many advantages over legacy XMPP SI filetransfer.
-Especially there is a defined fallback path to IBB.
-This should make those filetransfers very reliable.
-
-Note that as much code as possible should be re-used (e.g. from the already existing SOCKS5 and IBB implementation).
-The Jingle specification was designed with that in mind.
-
-Create XMPPWebSocketConnection
-------------------------------
-**Difficulty**: hard
-**Tags**: Java, Android, WebSocket, GSOC
-
-See [WebSocket (RFC 7395)](https://www.rfc-editor.org/rfc/rfc7395.txt).
-
 Add support for vCard4 (XEP-292) and add abstraction layer for vcard-temp
 -------------------------------------------------------------------------
 **Difficulty**: medium-hard
