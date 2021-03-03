@@ -4,21 +4,21 @@ Check that
 
 Then 
 
-1. Copy the Changelog from JIRA into `resources/releasedocs/changelog.html`
-2. Set the version in `version`
-3. export SMACK_VERSION=$(cat version)
-3. Create the commit: `git commit -a -m "Smack $SMACK_VERSION"`
-4. Create a *signed* tag: `git tag -s $SMACK_VERSION -m "Smack $SMACK_VERSION"`. It is important that the tag is created **before** the release is prepared and uploaded via gradle.
-5. Then clean and prepare release with
+- Copy the Changelog from JIRA into `resources/releasedocs/changelog.html`
+- Set the version in `version`
 
-    ```bash
-    git clean -x -d -f
-    gradle --no-parallel publish install
-    ```
+```
+export SMACK_VERSION=$(cat version)
+git commit -a -m "Smack $SMACK_VERSION" \
+  && git tag -s $SMACK_VERSION -m "Smack $SMACK_VERSION" \
+  && gradle --no-parallel publish install
+```
 
-    Note that only `uploadArchives` is required for the actual upload. But `eclipse`, `distributionZip` and `install` are usually a good idea to perform together with the upload.
-
-6. Edit version.gradle and create follow up commit
+- Edit `version` file and create follow up commit:
+```
+export SMACK_VERSION=$(cat version)
+git commit -a -m "Smack $SMACK_VERSION"
+```
 
 Then 
 
