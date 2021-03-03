@@ -9,8 +9,8 @@ Then
 
 ```
 export SMACK_VERSION=$(cat version)
-git commit -a -m "Smack $SMACK_VERSION" \
-  && git tag -s $SMACK_VERSION -m "Smack $SMACK_VERSION" \
+git commit -a -m "Smack ${SMACK_VERSION}" \
+  && git tag -s "${SMACK_VERSION}" -m "Smack ${SMACK_VERSION}" \
   && gradle --no-parallel publish install
 ```
 
