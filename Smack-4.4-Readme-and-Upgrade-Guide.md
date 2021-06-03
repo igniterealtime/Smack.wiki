@@ -146,7 +146,7 @@ configurations {
 }
 ```
 
-#### Smack configuration with experimental extensions (e.g. [XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
+#### Smack configuration with experimental extensions (e.g. [XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-0332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
 ```groovy
 dependencies {
   implementation "org.igniterealtime.smack:smack-android-extensions:4.4.0"
