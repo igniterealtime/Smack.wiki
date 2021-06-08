@@ -44,7 +44,7 @@ Including Smack 4.4 into your project
 Smack 4.4 provides three artifacts as entry points that you can refer to when including Smack in your project: smack-java8, smack-java8-full and smack-android. **A typical Smack setup may also want to declare additional dependencies on smack-tcp, smack-extensions and smack-experimental, although this is not necessary when using the smack-java8-full**.
 
 
-Projects that target a JVM supporting Java7
+Projects that target a JVM supporting Java8
 -------------------------------------------
 
 ### With Gradle
@@ -57,7 +57,7 @@ repositories {
   mavenCentral()
 }
 dependencies {
-   implementation "org.igniterealtime.smack:smack-java7:4.4.0"
+   implementation "org.igniterealtime.smack:smack-java8:4.4.0"
    // Optional for XMPPTCPConnection
    implementation "org.igniterealtime.smack:smack-tcp:4.4.0"
    // Optional for XMPP-IM (RFC 6121) support (Roster, Threaded Chats, …)
@@ -72,7 +72,7 @@ dependencies {
 ```xml
 <dependency>
         <groupId>org.igniterealtime.smack</groupId>
-        <artifactId>smack-java7</artifactId>
+        <artifactId>smack-java8</artifactId>
         <version>4.4.0</version>
 </dependency>
 <dependency>
@@ -95,7 +95,7 @@ dependencies {
 ### With Ivy
 
 ```xml
-<dependency org="org.igniterealtime.smack" name="smack-java7" rev="4.4.0"/>
+<dependency org="org.igniterealtime.smack" name="smack-java8" rev="4.4.0"/>
 <dependency org="org.igniterealtime.smack" name="smack-tcp" rev="4.4.0"/>
 <dependency org="org.igniterealtime.smack" name="smack-extensions" rev="4.4.0"/>
 ```
@@ -146,7 +146,8 @@ configurations {
 }
 ```
 
-#### Smack configuration with experimental extensions (e.g. [XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-0332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html)) 
+#### Smack configuration with experimental extensions (e.g. [XEP-0280](http://xmpp.org/extensions/xep-0280.html), [XEP-0352](http://xmpp.org/extensions/xep-0352.html), [XEP-0332](http://xmpp.org/extensions/xep-0332.html), [XEP-0335](http://xmpp.org/extensions/xep-0335.html))
+
 ```groovy
 dependencies {
   implementation "org.igniterealtime.smack:smack-android-extensions:4.4.0"
