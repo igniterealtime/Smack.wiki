@@ -6,6 +6,8 @@ Explain what you have tried, what you expected to happened, but what happened in
 - An XMPP trace of the exchanged stream elements between client and server, which can be obtained by setting `SmackConfiguration.DEBUG` (`DEBUG_ENABLED` in older Smack versions) to `true`.
 - The **relevant** code parts (please do not post whole source files!)
 
+Depend on the nature of your issue, you may also want to include a Java thread dump in your report.
+
 Please **do not** provide textual information as screenshot. Note that the stacktrace and the element trace may contain sensible information that you may want to obfuscate. Especially the SASL exchange may contain sensitive information.
 
 You may also want to take a look at 
