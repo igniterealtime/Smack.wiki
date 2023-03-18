@@ -130,6 +130,7 @@ dependencies {
 
 configurations {
 	all*.exclude group: 'xpp3', module: 'xpp3'
+	all*.exclude group: 'xpp3', module: 'xpp3_min'
 }
 ```
 
@@ -143,6 +144,7 @@ dependencies {
 
 configurations {
 	all*.exclude group: 'xpp3', module: 'xpp3'
+	all*.exclude group: 'xpp3', module: 'xpp3_min'
 }
 ```
 
@@ -157,6 +159,7 @@ dependencies {
 
 configurations {
 	all*.exclude group: 'xpp3', module: 'xpp3'
+	all*.exclude group: 'xpp3', module: 'xpp3_min'
 }
 ```
 
