@@ -25,4 +25,4 @@ Smack is open source and XMPP (RFC 6120, RFC 6121, XEPs) is an open standard. Th
 
 Ideally, in the end you will either know what you did wrong, or you will have found a bug in Smack which you can report, maybe even proposing a fix, in the forums.
 
-For file transfer/bytestream related help, see https://github.com/igniterealtime/Smack/wiki/Smack-XMPP-File-Transfer
+For file transfer/bytestream related help, see [[Smack XMPP File Transfer]]
