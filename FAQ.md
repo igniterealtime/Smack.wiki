@@ -7,7 +7,7 @@ Exception: `unable to find valid certification path to requested target`
 - Find a cert which when put in the trust store establishes a valid trust chain
 - Install a end-entity certificate which has a valid trust path on the service
 - Use TLS pinning (e.g. java-pinning) on the client side
-- Use TOFU principe for trust the certificate (e.g. Memorizing Trust Manager for Android).
+- Use TOFU principle for trust the certificate (e.g. [Memorizing Trust Manager for Android](https://github.com/ge0rg/MemorizingTrustManager)).
 - Accept all certificate (Don't do that)
 - Don't use TLS (Only in certain situations a viable option)
 
